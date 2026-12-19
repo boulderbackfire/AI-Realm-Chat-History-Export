@@ -336,7 +336,7 @@ a{color:#6cb6ff}
 .toolbar button{background:#1b1e24;color:var(--text);border:1px solid var(--line);border-radius:6px;padding:4px 10px;margin-right:6px;cursor:pointer}
 .view-ctl{display:inline-flex;flex-wrap:wrap;gap:6px 14px;margin-right:12px;font-size:.85rem}
 .dice{color:#6cb6ff;text-decoration:underline dotted}
-.beat-label{display:inline-block;font-size:.7rem;color:var(--muted);border:1px solid #333;border-radius:4px;padding:0 6px}
+.beat-label{display:none}
 `;
 
   // ---------- reconstruct the site's editable source (<say who=".." mood="..">) ----------
